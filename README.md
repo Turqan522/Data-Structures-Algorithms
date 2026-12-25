@@ -1,5 +1,22 @@
 # Algorithms · choosing the right tool
 
+[**Live demo · Route choice and algorithm design ↗**](https://turqan-data-lab.vercel.app/#dsa)　·　[Full screenshot](demo.jpg)
+
+**Business problem** · Choosing a route by the wrong objective can turn the fewest stops into a longer trip.
+
+**My contribution** · I combined my Python exercises with a pattern guide and reproducible comparisons against simpler solutions. The implementation and documentation were developed with AI assistance.
+
+**System architecture** · Adjacency lists → choose hop or weight objective → traverse → compare against reference cases.
+
+<details>
+<summary>Demo screenshot, scope and next steps</summary>
+
+![Route choice and algorithm design interactive demonstration](demo.jpg)
+
+The demo uses three nodes. The tests use small generated arrays and fixed graph cases. Compare BFS with Dijkstra below. Next, measure runtime and memory on sparse and dense networks separately.
+
+</details>
+
 **12 patterns** · **300 seeded test inputs** · Python standard library
 
 A bus can travel directly from A to B in nine minutes. Going through C takes two minutes plus three. Which path is shortest? [BFS](solutions.py) finds the single hop. [Dijkstra](patterns.py) finds the five-minute route. [Run both on the same network](test_patterns.py).
@@ -45,4 +62,5 @@ A is the target amount, k is the number of denominations. Hash table costs are e
 **Why mark on enqueue?** In a graph with cycles, two neighbors might discover the same vertex. Recording its parent immediately prevents a second visit and preserves the first shortest route. This assumes unweighted edges.
 
 The checks cover duplicate values, missing pairs, mismatched brackets, empty input, cycles, unreachable destinations and identical endpoints.
+
 
