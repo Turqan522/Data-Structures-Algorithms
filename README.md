@@ -1,5 +1,7 @@
 # Data structures and algorithms
 
+[**Python practice from PyCharm**](functions.py) · Eight functions covering Fibonacci, geometry, comparisons, averages, search, filtering and strings. Run `python functions.py` to check ten examples.
+
 [Read the solutions](solutions.py) · Run `python solutions.py` with Python 3. No dependencies.
 
 | Pattern | Key idea | Time | Extra space |
